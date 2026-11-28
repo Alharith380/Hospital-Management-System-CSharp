@@ -1,5 +1,7 @@
 # نظام إدارة المستشفى - C# .NET 8
 
+[![CI](https://github.com/Alharith380/Hospital-Management-System-CSharp/actions/workflows/ci.yml/badge.svg)](https://github.com/Alharith380/Hospital-Management-System-CSharp/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 نظام شامل لإدارة المستشفى مبني بلغة C# على منصة .NET 8، يعتمد على واجهة سطر أوامر (Console) ويستخدم مفاهيم البرمجة الكائنية التوجه (OOP) مع نمط المستودع (Repository Pattern) وحقن التبعيات (Dependency Injection).
 
 ## الميزات الرئيسية
@@ -89,3 +91,7 @@ HospitalSystem/
 ## الرخصة
 
 هذا المشروع للأغراض التعليمية.
+
+## الترخيص
+
+MIT — انظر [LICENSE](LICENSE).
